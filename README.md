@@ -4,10 +4,13 @@ A CHIP-8 emulator written in C (C23).
 
 ## Project Structure
 
-> **To be reviewed**
+> **To be reviewed:** remaining files and directories.
 
 ```text
-To be reviewed
+.
+├── .gitignore
+├── README.md
+└── ... (to be reviewed)
 ```
 
 ## Build and Run
